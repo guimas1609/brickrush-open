@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PrototypeIdentity" load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/prototype_identity.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/c19lego_model.gd" id="2"]
+[resource]
+script = ExtResource("1")
+prototype_name = "C19LEGO"
+primary = Color(0.025,0.055,0.14,1)
+accent = Color(1,0.357,0.031,1)
+accent_metallic = 0.0
+accent_roughness = 0.40
+paint_roughness = 0.40
+model_script = ExtResource("2")
+length_scale = 1.12
+pilot_suit = Color(0.03, 0.15, 0.36, 1)
+pilot_helmet = Color(1, 0.36, 0.035, 1)
+pilot_visor = Color(0.02, 0.055, 0.10, 1)
+pilot_skin = Color(0.50, 0.25, 0.10, 1)

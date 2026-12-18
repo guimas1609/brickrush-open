@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="WeatherProfile" load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/weather_profile.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/weather/cloudy_sky.hdr" id="2"]
+[resource]
+script = ExtResource("1")
+panorama = ExtResource("2")
+sun_uv = Vector2(0.59375,0.230469)
+sky_energy = 0.22
+exposure = 1.04
+ambient_energy = 0.92
+sun_energy = 0.58
+fog_density = 0.0012
+lamp_energy = 5.5

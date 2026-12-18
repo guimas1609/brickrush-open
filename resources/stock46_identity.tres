@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="PrototypeIdentity" load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/prototype_identity.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/nascar_model.gd" id="2"]
+[resource]
+script = ExtResource("1")
+prototype_name = "STOCK 46 LEGO"
+primary = Color(0.03,0.15,0.7,1)
+accent = Color(1,0.7,0,1)
+model_script = ExtResource("2")

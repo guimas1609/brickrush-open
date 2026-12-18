@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PrototypeIdentity" load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/prototype_identity.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/p16lego_model.gd" id="2"]
+[resource]
+script = ExtResource("1")
+prototype_name = "P16LEGO"
+primary = Color(0.52,0.018,0.035,1)
+accent = Color(0.045,0.05,0.06,1)
+accent_metallic = 0.0
+accent_roughness = 0.38
+paint_roughness = 0.34
+model_script = ExtResource("2")
+length_scale = 1.12
+pilot_suit = Color(0.72, 0.025, 0.055, 1)
+pilot_helmet = Color(0.97, 0.97, 0.92, 1)
+pilot_visor = Color(0.025, 0.07, 0.13, 1)
+pilot_skin = Color(0.95, 0.76, 0.18, 1)

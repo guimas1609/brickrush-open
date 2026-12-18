@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bpf3nhgpexycm"
+path="res://.godot/imported/Monaco Midnight.mp3-a67b4eaf18cd89b56b25051bc72ac037.mp3str"
+
+[deps]
+
+source_file="res://musica jogo/Monaco Midnight.mp3"
+dest_files=["res://.godot/imported/Monaco Midnight.mp3-a67b4eaf18cd89b56b25051bc72ac037.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

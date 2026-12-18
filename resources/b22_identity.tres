@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="PrototypeIdentity" load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/prototype_identity.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/b22_model.gd" id="2"]
+[resource]
+script = ExtResource("1")
+prototype_name = "B22"
+primary = Color(0.025,0.20,0.075,1)
+accent = Color(0.83,0.55,0.12,1)
+accent_metallic = 0.78
+accent_roughness = 0.28
+paint_roughness = 0.32
+length_scale = 1.12
+model_script = ExtResource("2")

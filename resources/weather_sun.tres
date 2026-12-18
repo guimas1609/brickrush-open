@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WeatherProfile" load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/weather_profile.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/weather/sun_sky.hdr" id="2"]
+[resource]
+script = ExtResource("1")
+display_name = "Sol"
+rainy = false
+panorama = ExtResource("2")
+sun_uv = Vector2(0.595703,0.339844)
+sky_energy = 0.90
+exposure = 0.95
+ambient_energy = 0.70
+sun_energy = 1.10
+sun_color = Color(1,0.949,0.867,1)
+fog_density = 0.00055
+fog_color = Color(0.69,0.76,0.82,1)
+wetness = 0.0
+lamp_energy = 0.0

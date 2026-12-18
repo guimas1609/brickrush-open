@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="VehicleConfig" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/vehicle_config.gd" id="1"]
+[resource]
+script = ExtResource("1")
+engine_force = 34000.0
+engine_falloff_exponent = 2.0
+maximum_speed = 105.0
+drag = 0.4

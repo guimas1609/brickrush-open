@@ -1,0 +1,13 @@
+Christ the Redeemer (Cristo Redentor)
+Author: Parlin Sitorus (credited as MWP in the GLB metadata)
+Author page: https://sketchfab.com/parlinsitorus
+Source: https://sketchfab.com/3d-models/christ-the-redeemer-cristo-redentor-157dbdb9d8654651a5e5c9af7b412398
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+License URL: https://creativecommons.org/licenses/by/4.0/
+
+Downloaded through the author's official Sketchfab GLB download on 2026-10-21.
+The unmodified original GLB retains its embedded authorship and license metadata.
+
+Changes in LEGO Racing: uniform scale, placement and orientation; replacement
+of the source's single untextured material with a matte weathered stone shader
+and subtle panel joints. No claim of endorsement by the original author.

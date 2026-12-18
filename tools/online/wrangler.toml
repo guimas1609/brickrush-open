@@ -1,0 +1,23 @@
+name = "brick-rush-online-test"
+main = "worker.mjs"
+compatibility_date = "2026-10-26"
+
+[vars]
+ENABLE_RACE = "true"
+ENABLE_RANKED = "false"
+
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "Room"
+
+[[durable_objects.bindings]]
+name = "AUTH_SESSIONS"
+class_name = "AuthSession"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Room"]
+
+[[migrations]]
+tag = "v2"
+new_sqlite_classes = ["AuthSession"]

@@ -1,0 +1,28 @@
+import assert from 'node:assert/strict';
+import { Tournament } from '../tools/online/tournament.mjs';
+
+assert.throws(() => new Tournament(['rio']));
+assert.throws(() => new Tournament(['rio', 'rio', 'rio', 'rio', 'unknown']));
+const cup = new Tournament(['rio', 'egypt', 'rio', 'saturn', 'interlagos']);
+assert.equal(cup.snapshot().next_map, 'rio');
+assert.throws(() => cup.recordRace([{ id: 'a', name: 'A', position: 2 }]));
+assert.throws(() => cup.recordRace([{ id: 'a', name: 'A', position: 1 }, { id: 'a', name: 'A', position: 2 }]));
+cup.recordRace([{ id: 'a', name: 'A', position: 1 }, { id: 'b', name: 'B', position: 2 }]);
+cup.recordRace([{ id: 'b', name: 'B', position: 1 }, { id: 'a', name: 'A', position: 2 }]);
+assert.deepEqual(cup.snapshot().standings.map(p => [p.id, p.points, p.rank]), [['a', 43, 1], ['b', 43, 1]]);
+cup.recordRace([{ id: 'a', name: 'A', position: 1 }]);
+assert.equal(cup.snapshot().standings[0].points, 68);
+assert.equal(cup.snapshot().standings[1].points, 43);
+cup.recordRace([]);
+cup.recordRace([]);
+assert.equal(cup.snapshot().complete, true);
+assert.throws(() => cup.recordRace([]));
+const longCup = new Tournament(Array(10).fill('rio'));
+longCup.recordRace(Array.from({ length: 11 }, (_, i) => ({ id: `${i}`, name: `${i}`, position: i + 1 })));
+assert.equal(longCup.snapshot().standings[9].points, 1);
+assert.equal(longCup.snapshot().standings[10].points, 0);
+const tiebreak = new Tournament(Array(5).fill('rio'));
+tiebreak.standings.set('a', { id: 'a', name: 'A', points: 50, finishes: [1, 0, 1] });
+tiebreak.standings.set('b', { id: 'b', name: 'B', points: 50, finishes: [0, 2] });
+assert.deepEqual(tiebreak.snapshot().standings.map(p => [p.id, p.rank]), [['a', 1], ['b', 2]]);
+console.log('ONLINE_TOURNAMENT_OK');

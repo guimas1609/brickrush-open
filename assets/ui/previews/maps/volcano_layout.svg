@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="430" viewBox="0 0 700 430">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#172c3b"/><stop offset="1" stop-color="#0c1824"/></linearGradient>
+    <linearGradient id="road" x2="0" y2="1"><stop stop-color="#ffb24a"/><stop offset="1" stop-color="#e45139"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#fff0bf" stroke-width="1.5"/></marker>
+  </defs>
+  <rect width="700" height="430" rx="24" fill="url(#bg)"/>
+  <rect x="24" y="22" width="270" height="42" rx="21" fill="#0a1620" fill-opacity=".88" stroke="#536476"/>
+  <text x="44" y="50" fill="#ffd36f" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="1">ESQUEMA DO TRAÇADO</text>
+  <!-- Projection of the generated centerline: 438 m legs, two opposite smooth S sequences and R80 turns. -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M189 411 L242 411 L262 411 M272 411 L338 411 L358 411 L478 411 C493 411 514 365 524 332 L495 292 L462 256 L452 206 L441 156 L408 119 L379 81 C366 57 301 57 288 81 L259 120 L226 169 L216 225 L205 281 L172 324 L143 332 C130 355 148 411 189 411" stroke="#263540" stroke-width="40"/>
+    <path d="M189 411 L242 411 L262 411" stroke="url(#road)" stroke-width="26"/>
+    <path d="M272 411 L338 411 L358 411 L478 411 C493 411 514 365 524 332 L495 292 L462 256 L452 206 L441 156 L408 119 L379 81 C366 57 301 57 288 81 L259 120 L226 169 L216 225 L205 281 L172 324 L143 332 C130 355 148 411 189 411" stroke="url(#road)" stroke-width="26"/>
+    <path d="M189 411 L242 411 L262 411 M272 411 L338 411 L358 411 L478 411 C493 411 514 365 524 332 L495 292 L462 256 L452 206 L441 156 L408 119 L379 81 C366 57 301 57 288 81 L259 120 L226 169 L216 225 L205 281 L172 324 L143 332 C130 355 148 411 189 411" stroke="#fff0bf" stroke-width="2" stroke-dasharray="7 9" marker-end="url(#arrow)"/>
+  </g>
+  <rect x="270" y="401" width="68" height="20" rx="3" fill="none" stroke="#ffe6aa" stroke-width="2"/>
+  <path d="M275 377 L273 399" stroke="#ffe6aa" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="244" y="367" fill="#ffe9af" font-family="Arial,sans-serif" font-size="13" font-weight="700">SALTO · VÃO 16 m</text>
+  <g filter="url(#glow)"><path d="M324 274 L360 210 L396 274 Z" fill="#422d30" stroke="#f18c49" stroke-width="4"/><ellipse cx="360" cy="274" rx="18" ry="7" fill="#ff6b25"/><path d="M358 262 C346 246 368 241 360 226 C380 243 368 253 379 262 Z" fill="#ff7d3e"/></g>
+  <circle cx="189" cy="411" r="9" fill="#fff2c9" stroke="#182631" stroke-width="4"/>
+  <text x="128" y="426" fill="#f7e6c4" font-family="Arial,sans-serif" font-size="14" font-weight="700">LARGADA</text>
+  <text x="360" y="298" text-anchor="middle" fill="#f7d0a1" font-family="Arial,sans-serif" font-size="12" font-weight="700">VULCÃO CENTRAL</text>
+  <text x="435" y="398" fill="#ffe9af" font-family="Arial,sans-serif" font-size="12" font-weight="700">RETA + S SUAVE</text>
+  <text x="514" y="310" fill="#ffe9af" font-family="Arial,sans-serif" font-size="11" font-weight="700">R80</text>
+</svg>

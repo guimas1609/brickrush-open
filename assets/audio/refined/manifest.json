@@ -1,0 +1,22 @@
+{
+  "seed": 20261020,
+  "original_procedural": true,
+  "description": "Filtered broadband wet scrub and short composite/plastic body/debris impacts; not field recordings.",
+  "effects": [
+    {
+      "file": "impact_light.wav",
+      "seconds": 0.45,
+      "peak": 0.7
+    },
+    {
+      "file": "impact_medium.wav",
+      "seconds": 0.45,
+      "peak": 0.7
+    },
+    {
+      "file": "impact_heavy.wav",
+      "seconds": 0.65,
+      "peak": 0.7
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "source": "AUDIO F1.m4a",
+  "sha256": "0c623f6e357cdee1a33da81967020659a24246f0024f12f87ee042bd1e5cd606",
+  "approved_bank_preserved": true,
+  "layers": [
+    {
+      "name": "low",
+      "file": "low.wav",
+      "anchor_hz": 387.59765625,
+      "duration_seconds": 4.074897959183674,
+      "source_segments": [
+        {
+          "start": 21.875,
+          "length": 0.75,
+          "hz": 419.8974609375,
+          "drift": 0.04906906015181991,
+          "rms": 0.19433168283551427,
+          "envelope": 0.04180997078495219,
+          "score": 0.09048209794892934
+        },
+        {
+          "start": 25.125,
+          "length": 0.75,
+          "hz": 355.2978515625,
+          "drift": 0.045443320724048455,
+          "rms": 0.19885514271864704,
+          "envelope": 0.10664696252171081,
+          "score": 0.09451974243921284
+        }
+      ],
+      "sequence": [
+        0,
+        1,
+        0,
+        2,
+        1,
+        2,
+        0,
+        1
+      ],
+      "approved_start_seconds": 22.625,
+      "peak": 0.5753183218279319,
+      "rms": 0.2,
+      "wrap_jump": 0.0,
+      "changes": "Approved take plus distinct nearby-pitch takes from same source, fixed pitch alignment with soxr, correlation-aligned 65ms splices, 80ms wrap crossfade; no random runtime pitch modulation."
+    },
+    {
+      "name": "mid",
+      "file": "mid.wav",
+      "anchor_hz": 462.9638671875,
+      "duration_seconds": 8.913786848072561,
+      "source_segments": [
+        {
+          "start": 17.75,
+          "length": 2.0,
+          "hz": 495.263671875,
+          "drift": 0.026755378847453593,
+          "rms": 0.21946950202559984,
+          "envelope": 0.0494959166902787,
+          "score": 0.037251330591715676
+        },
+        {
+          "start": 88.5,
+          "length": 1.25,
+          "hz": 506.0302734375,
+          "drift": 0.018053790157954407,
+          "rms": 0.214320858801504,
+          "envelope": 0.03459087524352407,
+          "score": 0.04562059660989492
+        },
+        {
+          "start": 85.0,
+          "length": 2.0,
+          "hz": 506.0302734375,
+          "drift": 0.039646595345740956,
+          "rms": 0.21578512204271372,
+          "envelope": 0.037718063606003965,
+          "score": 0.04880700277466969
+        },
+        {
+          "start": 87.5,
+          "length": 0.75,
+          "hz": 473.73046875,
+          "drift": 0.01484539238050411,
+          "rms": 0.21183852744745738,
+          "envelope": 0.03946051926067001,
+          "score": 0.055551231312333534
+        }
+      ],
+      "sequence": [
+        0,
+        1,
+        2,
+        0,
+        3,
+        1,
+        4,
+        0
+      ],
+      "approved_start_seconds": 6.5,
+      "peak": 0.5541361042524466,
+      "rms": 0.2,
+      "wrap_jump": 0.0,
+      "changes": "Approved take plus distinct nearby-pitch takes from same source, fixed pitch alignment with soxr, correlation-aligned 65ms splices, 80ms wrap crossfade; no random runtime pitch modulation."
+    },
+    {
+      "name": "high",
+      "file": "high.wav",
+      "anchor_hz": 495.263671875,
+      "duration_seconds": 11.496167800453515,
+      "source_segments": [
+        {
+          "start": 88.625,
+          "length": 1.25,
+          "hz": 516.796875,
+          "drift": 0.01589898669028243,
+          "rms": 0.21451245044269368,
+          "envelope": 0.032607634962645925,
+          "score": 0.04322363696200988
+        },
+        {
+          "start": 8.5,
+          "length": 0.75,
+          "hz": 516.796875,
+          "drift": 0.00921284663987611,
+          "rms": 0.21613859358019075,
+          "envelope": 0.02500839587068418,
+          "score": 0.04809051513736123
+        },
+        {
+          "start": 85.0,
+          "length": 2.0,
+          "hz": 506.0302734375,
+          "drift": 0.039646595345740956,
+          "rms": 0.21578512204271372,
+          "envelope": 0.037718063606003965,
+          "score": 0.04880700277466969
+        },
+        {
+          "start": 60.5,
+          "length": 2.0,
+          "hz": 516.796875,
+          "drift": 0.03776362363229024,
+          "rms": 0.20771120846211108,
+          "envelope": 0.07254394229125469,
+          "score": 0.05128327339593265
+        }
+      ],
+      "sequence": [
+        0,
+        1,
+        2,
+        0,
+        3,
+        1,
+        4,
+        0
+      ],
+      "approved_start_seconds": 17.75,
+      "peak": 0.5825681024216174,
+      "rms": 0.2,
+      "wrap_jump": 0.0,
+      "changes": "Approved take plus distinct nearby-pitch takes from same source, fixed pitch alignment with soxr, correlation-aligned 65ms splices, 80ms wrap crossfade; no random runtime pitch modulation."
+    }
+  ]
+}

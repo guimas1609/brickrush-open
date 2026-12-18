@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="VehicleConfig" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/vehicle_config.gd" id="1"]
+[resource]
+script = ExtResource("1")
+mass_kg = 1250.0
+engine_force = 33000.0
+engine_falloff_exponent = 2.0
+maximum_speed = 88.0
+brake_force = 26000.0
+steering_rate = 0.95
+steering_angle = 0.37
+spring_rate = 65000.0
+damping = 7000.0
+tire_grip = 1.32
+idle_rpm = 2500.0
+redline_rpm = 10000.0
+shift_up_rpm = 9200.0
+shift_down_rpm = 5000.0
+final_drive = 3.2
+front_downforce = 0.55
+rear_downforce = 0.8

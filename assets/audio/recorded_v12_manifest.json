@@ -1,0 +1,29 @@
+[
+  {
+    "file": "f1_recorded_low.wav",
+    "source_start_seconds": 74.0,
+    "source_length_seconds": 3,
+    "dominant_hz": 470.0,
+    "loop_seconds": 2.850793650793651,
+    "wrap_jump": 0.0,
+    "changes": "3-second excerpt, DC/sub-80Hz removal, ordered wrap crossfade, slow envelope correction, endpoint correction, normalization; continuous RPM/load playback"
+  },
+  {
+    "file": "f1_recorded_mid.wav",
+    "source_start_seconds": 28.75,
+    "source_length_seconds": 3,
+    "dominant_hz": 870.0,
+    "loop_seconds": 2.849659863945578,
+    "wrap_jump": 0.0,
+    "changes": "3-second excerpt, DC/sub-80Hz removal, ordered wrap crossfade, slow envelope correction, endpoint correction, normalization; continuous RPM/load playback"
+  },
+  {
+    "file": "f1_recorded_high.wav",
+    "source_start_seconds": 171.25,
+    "source_length_seconds": 3,
+    "dominant_hz": 1242.0,
+    "loop_seconds": 2.8481632653061224,
+    "wrap_jump": 0.0,
+    "changes": "3-second excerpt, DC/sub-80Hz removal, ordered wrap crossfade, slow envelope correction, endpoint correction, normalization; continuous RPM/load playback"
+  }
+]

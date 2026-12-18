@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PrototypeIdentity" load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/prototype_identity.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/p163_model.gd" id="2"]
+[resource]
+script = ExtResource("1")
+prototype_name = "P16.3"
+primary = Color(0.6588,0.051,0.1255,1)
+accent = Color(0.7412,0.5686,0.2667,1)
+accent_metallic = 0.65
+paint_roughness = 0.30
+model_script = ExtResource("2")

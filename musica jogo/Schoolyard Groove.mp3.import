@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dfj6kiv4pnw23"
+path="res://.godot/imported/Schoolyard Groove.mp3-7deabd5a6a92fcb1213f5e08cce1da1c.mp3str"
+
+[deps]
+
+source_file="res://musica jogo/Schoolyard Groove.mp3"
+dest_files=["res://.godot/imported/Schoolyard Groove.mp3-7deabd5a6a92fcb1213f5e08cce1da1c.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

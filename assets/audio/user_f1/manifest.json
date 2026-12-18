@@ -1,0 +1,51 @@
+{
+  "source": "AUDIO F1.m4a",
+  "sha256": "0c623f6e357cdee1a33da81967020659a24246f0024f12f87ee042bd1e5cd606",
+  "authorization": "User explicitly authorized local use and asserted rights in this conversation.",
+  "duration_seconds": 100.7049433106576,
+  "mix_rate": 44100,
+  "layers": [
+    {
+      "name": "low",
+      "file": "low.wav",
+      "source_start_seconds": 22.625,
+      "source_length_seconds": 0.75,
+      "anchor_hz": 387.59765625,
+      "pitch_drift": 0.03281489841975806,
+      "duration_seconds": 0.6178458049886622,
+      "rms": 0.19999995663956777,
+      "peak": 0.5483565782647175,
+      "wrap_jump": 0.0,
+      "silent_blocks": 0,
+      "changes": "Mono downmix, DC/rumble removal, bounded slow envelope leveling, correlation-aligned wrap crossfade, endpoint correction, loudness/headroom normalization."
+    },
+    {
+      "name": "mid",
+      "file": "mid.wav",
+      "source_start_seconds": 6.5,
+      "source_length_seconds": 0.75,
+      "anchor_hz": 462.9638671875,
+      "pitch_drift": 0.011602038408601368,
+      "duration_seconds": 0.6187528344671201,
+      "rms": 0.199999959687661,
+      "peak": 0.5478682821131016,
+      "wrap_jump": 0.0,
+      "silent_blocks": 0,
+      "changes": "Mono downmix, DC/rumble removal, bounded slow envelope leveling, correlation-aligned wrap crossfade, endpoint correction, loudness/headroom normalization."
+    },
+    {
+      "name": "high",
+      "file": "high.wav",
+      "source_start_seconds": 17.75,
+      "source_length_seconds": 2.0,
+      "anchor_hz": 495.263671875,
+      "pitch_drift": 0.026755378847453593,
+      "duration_seconds": 1.8536961451247165,
+      "rms": 0.1999999810338622,
+      "peak": 0.532029175695059,
+      "wrap_jump": 0.0,
+      "silent_blocks": 0,
+      "changes": "Mono downmix, DC/rumble removal, bounded slow envelope leveling, correlation-aligned wrap crossfade, endpoint correction, loudness/headroom normalization."
+    }
+  ]
+}

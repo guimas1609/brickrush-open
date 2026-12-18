@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b3ux68mdh5uvs"
+path="res://.godot/imported/Victorious Return.mp3-5bbe47a5e51b3d43b637f35cf81e2e29.mp3str"
+
+[deps]
+
+source_file="res://musica jogo/Victorious Return.mp3"
+dest_files=["res://.godot/imported/Victorious Return.mp3-5bbe47a5e51b3d43b637f35cf81e2e29.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

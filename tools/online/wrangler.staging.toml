@@ -1,0 +1,28 @@
+name = "brick-rush-online-staging"
+main = "worker.mjs"
+compatibility_date = "2026-10-26"
+
+[vars]
+ENABLE_RACE = "true"
+ENABLE_RANKED = "true"
+
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "Room"
+
+[[durable_objects.bindings]]
+name = "AUTH_SESSIONS"
+class_name = "AuthSession"
+
+[[d1_databases]]
+binding = "RANKINGS"
+database_name = "brick-rush-rankings-staging"
+database_id = "REPLACE_WITH_STAGING_D1_DATABASE_ID"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Room"]
+
+[[migrations]]
+tag = "v2"
+new_sqlite_classes = ["AuthSession"]

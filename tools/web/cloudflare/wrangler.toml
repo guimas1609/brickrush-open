@@ -1,0 +1,11 @@
+name = "brick-rush"
+main = "worker.mjs"
+compatibility_date = "2026-10-29"
+
+[assets]
+directory = "../../../build/web-cloudflare"
+binding = "ASSETS"
+
+[[r2_buckets]]
+binding = "GAME_FILES"
+bucket_name = "brick-rush-builds"

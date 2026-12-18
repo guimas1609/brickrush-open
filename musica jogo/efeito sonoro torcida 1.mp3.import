@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://diofgwqgw5tn"
+path="res://.godot/imported/efeito sonoro torcida 1.mp3-cd2c4190c9c32d3db4764044caf61d87.mp3str"
+
+[deps]
+
+source_file="res://musica jogo/efeito sonoro torcida 1.mp3"
+dest_files=["res://.godot/imported/efeito sonoro torcida 1.mp3-cd2c4190c9c32d3db4764044caf61d87.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

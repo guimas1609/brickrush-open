@@ -1,0 +1,45 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Brick Rush"
+run/main_scene="res://scenes/main_menu.tscn"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/online_auth_endpoint="https://brick-rush-online-test.vamo-lutar.workers.dev"
+config/ranking_api_url="https://brick-rush-online-test.vamo-lutar.workers.dev"
+config/ranking_public_enabled=false
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[physics]
+
+common/physics_ticks_per_second=120
+3d/physics_engine="Jolt Physics"
+common/physics_interpolation=true
+
+[rendering]
+
+renderer/rendering_method.mobile="gl_compatibility"
+renderer/rendering_method.web="gl_compatibility"
+reflections/reflection_atlas/reflection_size=128
+anti_aliasing/quality/msaa_3d=1
+environment/defaults/default_clear_color=Color(0.49, 0.7, 0.85, 1)
+lights_and_shadows/positional_shadow/atlas_size=2048
+textures/vram_compression/import_etc2_astc=true
+
+[autoload]
+
+GameSelection="*res://scripts/game_selection.gd"
+LoadingScreen="*res://scripts/loading_screen.gd"
